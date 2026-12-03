@@ -1,0 +1,22 @@
+{
+  "name": "euclid-geometry-game",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node node_modules/lean4bricks/scripts/fetch-runtime.mjs && node scripts/build.mjs",
+    "test": "node --test test/*.test.js",
+    "test:wasm": "node test/verify-wasm.mjs",
+    "start": "npm run build && node dist/serve.mjs"
+  },
+  "dependencies": {
+    "lean4bricks": "https://codeload.github.com/ai4mathproject/lean4bricks/tar.gz/2f4d31fa0ad4ea9579048cf56091cc44f04a85dd"
+  },
+  "devDependencies": {
+    "linkedom": "^0.18.15"
+  }
+}

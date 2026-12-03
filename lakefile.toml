@@ -1,0 +1,10 @@
+name = "euclidGeometryGame"
+version = "1.0.0"
+srcDir = "lean"
+defaultTargets = ["EuclidGeometry", "Problems"]
+
+[[lean_lib]]
+name = "EuclidGeometry"
+
+[[lean_lib]]
+name = "Problems"
